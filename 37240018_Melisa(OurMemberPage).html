@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="Style-OurMember.css">
+        <title>Our Members</title>
+    </head>
+
+    <footer>
+        <script>
+  const menu = document.getElementById("menu-toggle");
+
+  // Close menu after selecting a link
+  document.querySelectorAll(".navbar-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      menu.checked = false;
+    });
+  });
+
+  // Reset mobile menu when returning to desktop
+  const desktop = window.matchMedia("(min-width: 701px)");
+
+  desktop.addEventListener("change", () => {
+    if (desktop.matches) {
+      menu.checked = false;
+    }
+  });
+</script>
+    </footer>
+
+    <body> 
+
+    <nav class="navbar">
+        <a href="#home" class="navbar-logo" aria-label="HYENNA home"><img src="Assets/Logo_1.png" alt="HYENNA"></a>
+
+        <!-- mobile menu button -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+        <label for="menu-toggle" class="menu-button"></label>
+
+        <div class="navbar-links">
+        <a href="#home" class="active">Home</a>
+        <a href="#members" class="push">Our Members</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact Us</a>
+        </div>
+    </nav>
+
+        <div class="Judul">
+                <h1>Build Diffrent,<br>
+                    Meet The Crew !
+                </h1>
+            
+        <div class="Hyenna-BG">
+            <div class="member-row">
+            <svg class="kotakpink" viewBox="0 0 1512 234" preserveAspectRatio="none" aria-hidden="true">
+                <rect x="24" y="24" width="1464" height="186" fill="#ec4a86" filter="url(#grunge-rect)" />
+            </svg>
+        
+            <div class="member-grid">
+                <div class="member-card" tabindex="0">
+                    <img class="member-photo" src="image 1r.jpeg" alt="image1">
+                    <div class="member-info">
+                        <span class="member-name">Name</span>
+                        <span class="member-role">Job position</span>
+                    </div>
+                </div>
+
+                <div class="member-card" tabindex="0">
+                    <img class="member-photo" src="image 2r.jpeg" alt="image2">
+                    <div class="member-info">
+                        <span class="member-name">Name</span>
+                        <span class="member-role">Job position</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="member-row">
+            <svg class="kotakpink" viewBox="0 0 1512 234" preserveAspectRatio="none" aria-hidden="true">
+                <rect x="24" y="24" width="1464" height="186" fill="#ec4a86" filter="url(#grunge-rect)" />
+            </svg>
+            <div class="member-grid">
+                <div class="member-card" tabindex="0">
+                    <img class="member-photo" src="image 3r.jpeg" alt="image3">
+                    <div class="member-info">
+                        <span class="member-name">Name</span>
+                        <span class="member-role">Job position</span>
+                    </div>
+            </div>
+        </div>
+
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+                    <defs>
+                        <filter id="grunge-rect" x="-10%" y="-25%" width="120%" height="150%">
+                        
+                            <feTurbulence
+                            type="fractalNoise"
+                            baseFrequency="0.04 0.55"
+                            numOctaves="4"
+                            seed="9"
+                            result="noise"
+                        />
+                        <feDisplacementMap
+                            in="SourceGraphic"
+                            in2="noise"
+                            scale="26"
+                            xChannelSelector="R"
+                            yChannelSelector="G"
+                        />
+                        </filter>
+                    </defs>
+            </svg>
+
+            <filter id="grunge-border" x="-10%" y="-10%" width="120%" height="120%">
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.06 0.45"
+                    numOctaves="3"
+                    seed="17"
+                    result="noise"
+                />
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="12"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+            </filter>
+    </body>
+</html>
