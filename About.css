@@ -1,0 +1,547 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+body {
+    background-color: #04060B;
+    color: #C1C3E2; 
+}
+
+
+/* MAIN CONTAINER */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 114px auto;
+    padding-right: 10px;
+}
+
+
+/*ABOUT SECTION */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 22px;
+    margin-bottom: 43px;
+}
+
+
+/* ABOUT CONTENT */
+
+.about-content {
+    background-color: #4D5BA3;
+    border-radius: 7px;
+    padding: 25px 23px;
+    min-height: 425px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.about-content h1 {
+    color: #EC4A86;
+    font-family: 'Black Ops One';
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.about-content > p {
+    font-family: 'JetBrains Mono';
+    font-size: 16px;
+    line-height: 1.5;
+    color: #C1C3E2;
+    margin-bottom: 25px;
+}
+
+
+/* INSTAGRAM */
+
+.instagram {
+    background-color: #3D3E4C;
+    padding: 20px 14px;
+    border-radius: 4px;
+    margin-top: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.instagram span {
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    font-size: 12px;
+    color: #F2891E;
+    display: block;
+}
+
+.instagram h3 {
+    font-family: 'Space Grotesk';
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.instagram a {
+    text-decoration: none;
+    background-color: #EC4A86;
+    color: #C1C3E2;
+    font-family: 'Space Grotesk';
+    font-weight: 700;
+    font-size: 16px;
+    padding: 9px 18px;
+    border-radius: 4px;
+}
+
+
+/* QUICK FACTS */
+
+.quick-facts {
+    background-color: #4D5BA3;
+    border-radius: 6px;
+    padding: 17px 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quick-facts h3 {
+    font-size: 24px;
+    font-family: 'Space Grotesk';
+    font-weight: 700;
+}
+
+.fact-box {
+    background-color: #3D3E4C;
+    padding: 15px 9px;
+    border-radius: 4px;
+}
+
+.fact-box span {
+    display: block;
+    color: #F2891E;
+    font-family: 'JetBrains Mono';
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 2px;
+}
+
+.fact-box p {
+    font-family: 'JetBrains Mono';
+    font-size: 16px;
+    font-weight: 400;
+    color: #C1C3E2;
+}
+
+
+/* SERVICES SECTION */
+
+.services-section {
+    margin-bottom: 36px;
+}
+
+.services-section h2,
+.niche-section h2 {
+    font-family: 'Space Grotesk';
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+/* GRID 3 COLUMNS */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* SERVICE CARD */
+
+.service-card {
+    background-color: #4D5BA3;
+    border-radius: 7px;
+    padding: 16px 16px;
+    min-height: 454px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* CARD IMAGE */
+
+.service-card img {
+    width: 100%;
+    height: 168px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+
+/* CARD TEXT */
+
+.service-card h3 {
+    font-family: 'Space Grotesk';
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.service-card p {
+    color: #C1C3E2;
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 9px;
+}
+
+
+/* CARD LIST */
+
+.service-card ul {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.service-card li {
+    position: relative;
+    padding-left: 11px;
+    font-family: 'JetBrains Mono';
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: #C1C3E2;
+}
+
+.service-card li::before {
+    content: "●";
+    position: absolute;
+    left: 0;
+    color: #F2891E;
+    font-size: 12px;
+}
+
+.service-card:nth-child(2) li::before {
+    color: #B5C4FF;
+}
+
+.service-card:nth-child(3) li::before {
+    color: #ed4389;
+}
+
+
+/* CARD BOTTOM LABEL */
+
+.card-label {
+    background-color: #3D3E4C;
+    color: #F2891E;
+    font-family: 'JetBrains Mono';
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    padding: 5px;
+    margin-top: auto;
+}
+
+
+/* NICHE SECTION */
+
+.niche-section {
+    margin-bottom: 62px;
+}
+
+
+/* NICHE GRID */
+
+.niche-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* NICHE CARD */
+
+.niche-card {
+    background-color: #4D5BA3;
+    border-radius: 7px;
+    padding: 17px 16px;
+    min-height: 398px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* NICHE CARD TEXT */
+
+.niche-card h3 {
+    font-family: 'Space Grotesk';
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.niche-card > p {
+    color: #C1C3E2;
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+
+/* INFORMATION BOX */
+
+.info-box {
+    background-color: #3D3E4C;
+    border-radius: 4px;
+    padding: 8px 9px;
+    margin-bottom: 14px;
+}
+
+.info-box span {
+    display: block;
+    color: #F2891E;
+    font-family: 'JetBrains Mono';
+    font-weight: 400;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.niche-card:nth-child(2) .info-box span {
+    color: #C1C3E2;
+}
+
+.niche-card:nth-child(3) .info-box span {
+    color: #EC4A86;
+}
+
+.info-box p,
+.info-box li {
+    font-family: 'JetBrains Mono';
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #C1C3E2;
+}
+
+.info-box ul {
+    list-style: none;
+}
+
+.info-box li::before {
+    content: "● ";
+    color: #C1C3E2;
+}
+
+
+/* NICHE IMAGE */
+
+.niche-card img {
+    width: 100%;
+    height: 122px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-top: auto;
+}
+
+
+/* CTA SECTION */
+
+.cta-section {
+    background-color: #4D5BA3;
+    border-radius: 7px;
+    min-height: 227px;
+    padding: 35px 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+
+/* CTA TEXT */
+
+.cta-content {
+    max-width: 580px;
+}
+
+.cta-content h2 {
+    color: #F2891E;
+    font-family: 'Space Grotesk';
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 7px;
+}
+
+.cta-content p {
+    color: #C1C3E2;
+    font-family: 'JetBrains Mono';
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+
+/* CTA BUTTON */
+
+.cta-button {
+    text-decoration: none;
+    background-color: #EC4A86;
+    color: #C1C3E2;
+    font-family: 'Space Grotesk';
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 13px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        min-height: 350px;
+    }
+
+    .quick-facts {
+        min-height: auto;
+    }
+
+    .services-grid,
+    .niche-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-card,
+    .niche-card {
+        min-height: 420px;
+    }
+
+    .cta-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .services-grid,
+    .niche-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content h1 {
+        font-size: 25px;
+    }
+
+    .services-section h2,
+    .niche-section h2 {
+        font-size: 18px;
+    }
+
+    .cta-content h2 {
+        font-size: 18px;
+    }
+
+    .service-card,
+    .niche-card {
+        min-height: auto;
+    }
+
+    .service-card img {
+        height: 200px;
+    }
+
+    .niche-card img {
+        height: 170px;
+    }
+
+}
+
+/* ANIMATION HOVER BUTTON */
+@keyframes wiggle {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-3deg);
+    }
+
+    50% {
+        transform: rotate(3deg);
+    }
+
+    75% {
+        transform: rotate(-3deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.instagram a {
+    display: inline-block;
+    transition: filter 0.2s ease;
+}
+
+.instagram a:hover {
+    animation: wiggle 1.2s ease-in-out infinite;
+    filter: brightness(0.85);
+}
+
+
+/* BOOK VIA BUTTON */
+.cta-button {
+    display: inline-block;
+    transition: filter 0.2s ease;
+}
+
+.cta-button:hover {
+    animation: wiggle 1.2s ease-in-out infinite;
+    filter: brightness(0.85);
+}
+
+/* CARD HOVER TRANSITION */
+.service-card,
+.niche-card {
+    transition: transform 0.5s ease
+}
+
+/* CARD HOVER EFFECT */
+.service-card:hover,
+.niche-card:hover {
+    transform: translateY(-6px);
+}
