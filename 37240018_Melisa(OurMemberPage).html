@@ -11,14 +11,12 @@
         <script>
   const menu = document.getElementById("menu-toggle");
 
-  // Close menu after selecting a link
   document.querySelectorAll(".navbar-links a").forEach(link => {
     link.addEventListener("click", () => {
       menu.checked = false;
     });
   });
 
-  // Reset mobile menu when returning to desktop
   const desktop = window.matchMedia("(min-width: 701px)");
 
   desktop.addEventListener("change", () => {
@@ -40,7 +38,7 @@
 
         <div class="navbar-links">
         <a href="#home" class="active">Home</a>
-        <a href="#members" class="push">Our Members</a>
+        <a href="#members" class="push">Our Members</a> 
         <a href="#about">About</a>
         <a href="#contact">Contact Us</a>
         </div>
@@ -61,16 +59,16 @@
                 <div class="member-card" tabindex="0">
                     <img class="member-photo" src="image 1r.jpeg" alt="image1">
                     <div class="member-info">
-                        <span class="member-name">Name</span>
-                        <span class="member-role">Job position</span>
+                        <span class="member-name">Michel</span>
+                        <span class="member-role">JAdmin</span>
                     </div>
                 </div>
 
                 <div class="member-card" tabindex="0">
                     <img class="member-photo" src="image 2r.jpeg" alt="image2">
                     <div class="member-info">
-                        <span class="member-name">Name</span>
-                        <span class="member-role">Job position</span>
+                        <span class="member-name">Margaretha</span>
+                        <span class="member-role">Admin</span>
                     </div>
                 </div>
             </div>
@@ -84,8 +82,17 @@
                 <div class="member-card" tabindex="0">
                     <img class="member-photo" src="image 3r.jpeg" alt="image3">
                     <div class="member-info">
-                        <span class="member-name">Name</span>
-                        <span class="member-role">Job position</span>
+                        <span class="member-name">Florencia</span>
+                        <span class="member-role">Artist</span>
+                    </div>
+            </div>
+
+            <div class="member-grid">
+                <div class="member-card" tabindex="0">
+                    <img class="member-photo" src="image 1r.jpeg" alt="image3">
+                    <div class="member-info">
+                        <span class="member-name">Keidy</span>
+                        <span class="member-role">Artist</span>
                     </div>
             </div>
         </div>
