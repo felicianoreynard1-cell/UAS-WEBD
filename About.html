@@ -8,6 +8,21 @@
 </head>
 <body>
 
+    <nav class="navbar">
+        <a href="#home" class="navbar-logo" aria-label="HYENNA home"><img src="Assets/Logo_1.png" alt="HYENNA"></a>
+
+        <!-- mobile menu button -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+        <label for="menu-toggle" class="menu-button"></label>
+
+        <div class="navbar-links">
+          <a href="#home" class="active">Home</a>
+          <a href="#members" class="push">Our Members</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact Us</a>
+    </div>
+    </nav>
+    
     <main class="container">
 
         <!-- ABOUT HYENNA -->
@@ -267,5 +282,52 @@
 
     </main>
 
+<footer class="footer" id="contact">
+    <div class="footer-grid">
+      <div>
+        <div class="placeholder footer-logo">
+          <img src="Assets/Logo_1.png" alt="HYENNA logo">
+        </div>
+        <p>Temporary tattoos. Permanent attitude.</p>
+      </div>
+
+      <div>
+        <h3>EXPLORE</h3>
+        <a href="#home">Home</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#about">About</a>
+        <a href="#members">Our Members</a>
+      </div>
+
+      <div>
+        <h3>GET IN TOUCH</h3>
+        <a href="mailto:hello@example.com">Email</a>
+        <a href="https://www.instagram.com/hyenna.tattoo/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+
+    <p class="footer-copyright">© 2026 HYENNA. All rights reserved.</p>
+  </footer>
+
+<script>
+  const menu = document.getElementById("menu-toggle");
+
+  // Close menu after selecting a link
+  document.querySelectorAll(".navbar-links a").forEach(link => {
+    link.addEventListener("click", () => {
+      menu.checked = false;
+    });
+  });
+
+  // Reset mobile menu when returning to desktop
+  const desktop = window.matchMedia("(min-width: 701px)");
+
+  desktop.addEventListener("change", () => {
+    if (desktop.matches) {
+      menu.checked = false;
+    }
+  });
+</script>
+    
 </body>
 </html>
