@@ -250,5 +250,127 @@ body{
   }
 }
 
+/* ===== Navbar: sticky; desktop = links in a row, mobile = hamburger dropdown ===== */
 
+/* ===== Navbar ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 4px var(--side-space);
+  background: var(--accent);
+  font: 700 15px var(--font-heading);
+}
+
+.navbar a {
+  color: var(--navbar-text);
+  text-decoration: none;
+}
+
+.navbar-logo {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  margin-right: 24px;
+}
+
+.navbar-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Desktop navigation */
+.navbar-links {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-links a {
+  padding: 6px 0;
+}
+
+.navbar .active {
+  color: #000;
+  border-bottom: 3px solid #000;
+}
+
+.navbar .push {
+  margin-left: auto;
+}
+
+/* Hide mobile controls on desktop */
+.menu-toggle,
+.menu-button {
+  display: none;
+}
+
+/* Mobile navigation */
+@media (max-width: 700px) {
+  .menu-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .menu-button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-left: auto;
+    font-size: 1.7rem;
+    color: var(--navbar-text);
+    cursor: pointer;
+  }
+
+  .menu-button::before {
+    content: "☰";
+  }
+
+  .menu-toggle:checked + .menu-button::before {
+    content: "✕";
+  }
+
+  .menu-toggle:focus-visible + .menu-button {
+    outline: 2px solid #000;
+  }
+
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 4px var(--side-space) 12px;
+    background: var(--accent);
+    box-shadow: 0 16px 24px rgba(0, 0, 0, 0.5);
+  }
+
+  .menu-toggle:checked ~ .navbar-links {
+    display: flex;
+  }
+
+  .navbar-links a {
+    padding: 14px 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.15);
+  }
+
+  .navbar .active {
+    border-bottom: 0;
+  }
+
+  .navbar .push {
+    margin-left: 0;
+  }
+}
 
