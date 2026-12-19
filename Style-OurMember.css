@@ -250,13 +250,53 @@ body{
   }
 }
 
-/* ===== Navbar: sticky; desktop = links in a row, mobile = hamburger dropdown ===== */
+/* ===== SHARED DEPENDENCIES ===== */
+:root {
+  --accent: #f2891e;
+  --navbar-text: #ffffff;
+  --background: #04060B;
+  --text: #C1C3E2;
+  --side-space: clamp(20px, 8vw, 140px);
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Space Mono", monospace;
+}
 
-/* ===== Navbar ===== */
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+}
+
+[id] {
+  scroll-margin-top: 64px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* ===== NAVBAR ===== */
 .navbar {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: 100;
   display: flex;
   align-items: center;
   min-height: 56px;
@@ -283,7 +323,6 @@ body{
   object-fit: contain;
 }
 
-/* Desktop navigation */
 .navbar-links {
   flex: 1;
   display: flex;
@@ -304,13 +343,55 @@ body{
   margin-left: auto;
 }
 
-/* Hide mobile controls on desktop */
 .menu-toggle,
 .menu-button {
   display: none;
 }
 
-/* Mobile navigation */
+
+/* ===== FOOTER ===== */
+.footer {
+  padding: 48px var(--side-space) 20px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 32px;
+  padding-bottom: 36px;
+}
+
+.footer-grid h3 {
+  font-family: var(--font-heading);
+  margin-bottom: 8px;
+}
+
+.footer-logo {
+  width: 100px;
+  height: 50px;
+  margin-bottom: 12px;
+}
+
+.footer-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.footer-grid a {
+  display: block;
+  padding: 6px 0;
+  text-decoration: none;
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+  border-top: 1px solid currentColor;
+  padding-top: 20px;
+}
+
+
+/* ===== MOBILE NAVBAR ===== */
 @media (max-width: 700px) {
   .menu-toggle {
     display: block;
@@ -373,4 +454,3 @@ body{
     margin-left: 0;
   }
 }
-
